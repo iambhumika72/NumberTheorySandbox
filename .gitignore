@@ -1,0 +1,21 @@
+# Build directories
+build/
+bin/
+
+# Executables
+*.exe
+*.dll
+
+# Dependencies (cloned manually as per README)
+imgui/
+
+# IDEs and Editors
+.vscode/
+.vs/
+*.suo
+*.user
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
